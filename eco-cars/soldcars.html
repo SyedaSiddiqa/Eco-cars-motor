@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sold Vehicles | Eco Cars Motor Company</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700;800&family=Barlow+Condensed:wght@700;800&display=swap" rel="stylesheet" />
+<link href="soldcars.css" rel="stylesheet" />
+
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar d-none d-md-block">
+  <div class="container-fluid px-4">
+    <div class="d-flex align-items-center justify-content-between">
+      <div class="d-flex align-items-center gap-3">
+        <p class="mb-0">Eco Cars Motor Company (London):</p>
+        <a href="#"><i class="fas fa-phone-alt me-1"></i> 0114 437 2786</a>
+        <span class="text-muted">|</span>
+        <p class="mb-0">Eco Cars Motor Company (Yorkshire):</p>
+        <a href="#"><i class="fas fa-phone-alt me-1"></i> 0114 437 2786</a>
+        <span class="text-muted">|</span>
+        <a href="#"><i class="fab fa-whatsapp me-1" style="color:#25d366"></i> WhatsApp</a>
+        <span class="text-muted">|</span>
+        <a href="#"><i class="fas fa-map-marker-alt me-1"></i> View Locations</a>
+      </div>
+      <div class="d-flex align-items-center gap-2">
+        <a href="#" class="contact-btn">Connect with us</a>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg main-nav">
+  <div class="container-fluid px-4">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+      <img src="https://images.67degreescdn.co.uk/h7nXr0mK2U3nHuY0NLPhdIMoTh0=/fit-in/150x64/filters:no_upscale()/247/1/d5bf8d4427b57b960d86_eco-cars-motor-company.png"
+           srcset="https://images.67degreescdn.co.uk/h7nXr0mK2U3nHuY0NLPhdIMoTh0=/fit-in/150x64/filters:no_upscale()/247/1/d5bf8d4427b57b960d86_eco-cars-motor-company.png 1x, https://images.67degreescdn.co.uk/JA_qgcSFiMSkCHSStkLVjH1SKAQ=/fit-in/300x128/filters:no_upscale()/247/1/d5bf8d4427b57b960d86_eco-cars-motor-company.png 2x"
+           alt="Eco Cars Motor Company Ltd" class="eco">
+    </a>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="used-cars.html">Used Cars</a></li>
+        <li class="nav-item"><a class="nav-link active" href="soldcars.html">Sold Cars</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="valueyourcar.html" data-bs-toggle="dropdown">Value Your Car</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="partexchange.html">Part Exchange</a></li>
+            <li><a class="dropdown-item" href="sellyourcar.html">Sell Your Car</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="finance.html">Finance</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="additionalservices.html" data-bs-toggle="dropdown">Additional Services</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="warranty.html">Warranty</a></li>
+            <li><a class="dropdown-item" href="vechilesourcing.html">Vehicle Sourcing</a></li>
+            <li><a class="dropdown-item" href="vechileexport.html">Vehicle Export Services</a></li>
+            <li><a class="dropdown-item" href="nationwide.html">Nationwide Delivery</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="about.html" data-bs-toggle="dropdown">About Us</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="about.html">About Us</a></li>
+            <li><a class="dropdown-item" href="japneseimports.html">Japanese Imports Explained</a></li>
+            <li><a class="dropdown-item" href="imda.html">IMDA Members</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="review.html">Reviews</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-icons d-none d-lg-flex ms-3">
+        <a href="#"><i class="far fa-heart"></i></a>
+        <a href="#"><i class="fas fa-user"></i></a>
+        <a href="#" class="nav-menu-trigger"><i class="fas fa-bars"></i></a>
+      </div>
+    </div>
+    <a href="#" class="nav-menu-trigger d-lg-none ms-2" style="color:#fff;font-size:22px;padding:4px 8px;">
+      <i class="fas fa-bars"></i>
+    </a>
+  </div>
+</nav>
+
+<!-- SIDE PANEL OVERLAY -->
+<div id="sidePanelOverlay" class="side-overlay"></div>
+<div id="sidePanel" class="side-panel">
+  <button id="sidePanelClose" class="sp-close"><i class="fas fa-times"></i></button>
+  <div class="sp-section">
+    <h2 class="sp-heading">Get in touch</h2>
+    <p class="sp-subtext">Enquire online or visit us for personalised assistance.</p>
+    <div class="sp-contact-box">
+      <p class="sp-branch">Eco Cars Motor Company (London):</p>
+      <a href="tel:01144372786" class="sp-call-btn"><i class="fas fa-phone-alt"></i> 0114 437 2786</a>
+      <p class="sp-branch mt-3">Eco Cars Motor Company (Yorkshire):</p>
+      <a href="tel:01144372786" class="sp-call-btn"><i class="fas fa-phone-alt"></i> 0114 437 2786</a>
+      <a href="https://wa.me/441144372786" class="sp-call-btn sp-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+    </div>
+  </div>
+  <div class="sp-section">
+    <h2 class="sp-heading">Explore</h2>
+    <div class="sp-menu">
+      <div class="sp-menu-item"><a href="index.html" class="sp-menu-link">Home</a></div>
+      <div class="sp-menu-item"><a href="finance.html" class="sp-menu-link">Finance</a></div>
+      <div class="sp-menu-item"><a href="used-cars.html" class="sp-menu-link">Used Cars</a></div>
+      <div class="sp-menu-item"><a href="soldcars.html" class="sp-menu-link">Sold Cars</a></div>
+      <div class="sp-menu-item has-sub">
+        <a href="valueyourcar.html" class="sp-menu-link">Value Your Car <i class="fas fa-chevron-right sp-arrow"></i></a>
+        <div class="sp-submenu"><a href="partexchange.html">Part Exchange</a><a href="sellyourcar.html">Sell Your Car</a></div>
+      </div>
+      <div class="sp-menu-item has-sub">
+        <a href="additionalservices.html" class="sp-menu-link">Additional Services <i class="fas fa-chevron-right sp-arrow"></i></a>
+        <div class="sp-submenu"><a href="warranty.html">Warranty</a><a href="vechilesourcing.html">Vehicle Sourcing</a><a href="vechileexport.html">Vehicle Export</a><a href="nationwide.html">Nationwide Delivery</a></div>
+      </div>
+      <div class="sp-menu-item has-sub">
+        <a href="about.html" class="sp-menu-link">About Us <i class="fas fa-chevron-right sp-arrow"></i></a>
+        <div class="sp-submenu"><a href="about.html">About Us</a><a href="japneseimports.html">Japanese Imports</a><a href="imda.html">IMDA Members</a></div>
+      </div>
+      <div class="sp-menu-item"><a href="review.html" class="sp-menu-link">Reviews</a></div>
+      <div class="sp-menu-item"><a href="contact.html" class="sp-menu-link">Contact</a></div>
+    </div>
+  </div>
+</div>
+
+<!-- BREADCRUMB -->
+<div class="breadcrumb-bar">
+  <div class="container-fluid px-4">
+    <a href="index.html">Home</a>
+    <span>›</span>
+    <span class="current">Vehicles</span>
+  </div>
+</div>
+
+<!-- PAGE TITLE -->
+<div class="page-title-bar">
+  <div class="container-fluid px-4">
+    <h1>Sold Vehicles</h1>
+  </div>
+</div>
+
+<!-- CONTROLS BAR -->
+<div class="controls-bar container-fluid px-4">
+  <div class="d-flex align-items-center gap-2">
+    <span class="sort-label">Sort By:</span>
+    <select class="sort-select">
+      <option>Price (Low to High)</option>
+      <option>Price (High to Low)</option>
+      <option>Newest First</option>
+      <option>Mileage (Low to High)</option>
+    </select>
+  </div>
+  <div class="d-flex align-items-center gap-2">
+    <span class="per-page-label">Per Page:</span>
+    <select class="per-page-select"><option>20</option><option>30</option><option>50</option></select>
+    <div class="view-btns ms-2">
+      <a href="#" class="active" title="Grid View"><i class="fas fa-th"></i></a>
+      <a href="#" title="List View"><i class="fas fa-list"></i></a>
+    </div>
+  </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="main-content container-fluid px-4">
+  <div class="cars-grid">
+
+
+    <div class="car-card">
+      <div class="card-img-wrap">
+        <span class="badge-tag badge-green">£0 DEPOSIT FINANCE✅FSH✅2KEYS✅</span>
+        <div class="card-icons"><a href="#"><i class="far fa-heart"></i></a><a href="#"><i class="fas fa-random"></i></a></div>
+        <img src="https://images.67degreescdn.co.uk/Y0a0Q8hgI9tNi0f-yxhB2IxiHQo=/fit-in/1198x898/filters:fill(0d0d0d)/247/3/492841/17514378316864d207d5f73_262c2864-26ae-11f0-bb05-1646053aaf43.jpeg" alt="Audi A7" loading="lazy" />
+      </div>
+      <div class="card-body">
+        <div class="car-name">Audi A7</div>
+        <div class="car-spec">3.0 TDI V6 50 S line Sportback Tiptronic quattro Euro 6 (s/s) 5dr</div>
+        <div class="car-details">
+          <span><i class="fas fa-calendar-alt"></i>2019</span>
+          <span><i class="fas fa-tachometer-alt"></i>50,799 miles</span>
+          <span><i class="fas fa-cog"></i>Automatic</span>
+          <span><i class="fas fa-gas-pump"></i>Diesel</span>
+        </div>
+        <div class="sold-label">SOLD</div>
+      </div>
+    </div>
+
+    <div class="car-card">
+      <div class="card-img-wrap">
+        <span class="badge-tag badge-red">4WD✔GRADE4B✔8SEATER✔ULEZ✔</span>
+        <div class="card-icons"><a href="#"><i class="far fa-heart"></i></a><a href="#"><i class="fas fa-random"></i></a></div>
+        <img src="https://images.67degreescdn.co.uk/KxfNwxkhKDeRUYSVWYUFx_yzKCA=/fit-in/1198x898/filters:fill(0d0d0d)/247/3/458679/174129826067ca1a54b31cd_1ca94610e0b04d359da0ec51b4d2ee75.jpg" alt="Toyota Alphard" loading="lazy" />
+      </div>
+      <div class="card-body">
+        <div class="car-name">Toyota Alphard</div>
+        <div class="car-spec">+RARE 4WD+GRADE 4B+8 SEATER+WAXOIL+</div>
+        <div class="car-details">
+          <span><i class="fas fa-calendar-alt"></i>2014</span>
+          <span><i class="fas fa-tachometer-alt"></i>64,130 miles</span>
+          <span><i class="fas fa-cog"></i>Automatic</span>
+          <span><i class="fas fa-gas-pump"></i>petrol</span>
+        </div>
+        <div class="sold-label">SOLD</div>
+      </div>
+    </div>
+
+    <div class="car-card">
+      <div class="card-img-wrap">
+        <span class="badge-tag badge-green">SUNROOFS✅ULEZ✅8 SEATER ✅FSH✅</span>
+        <div class="card-icons"><a href="#"><i class="far fa-heart"></i></a><a href="#"><i class="fas fa-random"></i></a></div>
+        <img src="https://images.67degreescdn.co.uk/i2UbpM2b5eo-geQhdTKYKFxy2To=/fit-in/1198x898/filters:fill(0d0d0d)/247/3/436436/173855945067a04fdacdbb5_acb99194fe854fe7b96e6569cc68a2c3.jpg" alt="Toyota Alphard" loading="lazy" />
+      </div>
+      <div class="card-body">
+        <div class="car-name">Toyota Alphard</div>
+        <div class="car-spec">8 SEATER+TWIN SUNROOF+RARE</div>
+        <div class="car-details">
+          <span><i class="fas fa-calendar-alt"></i>2012</span>
+          <span><i class="fas fa-tachometer-alt"></i>53,900 miles</span>
+          <span><i class="fas fa-cog"></i>Automatic</span>
+          <span><i class="fas fa-gas-pump"></i>petrol</span>
+        </div>
+        <div class="sold-label">SOLD</div>
+      </div>
+    </div>
+
+    <div class="car-card">
+      <div class="card-img-wrap">
+        <span class="badge-tag badge-orange">V6✅HYBRID✅ULEZ✅FSH✅</span>
+        <div class="card-icons"><a href="#"><i class="far fa-heart"></i></a><a href="#"><i class="fas fa-random"></i></a></div>
+        <img src="https://images.67degreescdn.co.uk/zQTHlJ3TQ3m3x6umJGAsrUBf0Zg=/fit-in/1198x898/filters:fill(0d0d0d)/247/3/459278/174144639667cc5cfc8b1df_4b717e948bf64778a3ab18215db15b4a.jpg" alt="Volkswagen Passat" loading="lazy" />
+      </div>
+      <div class="card-body">
+        <div class="car-name">Volkswagen touareg</div>
+        <div class="car-spec">3.0h TSI V6 Hybrid Tiptronic 4WD Euro 5 (s/s) 5dr</div>
+        <div class="car-details">
+          <span><i class="fas fa-calendar-alt"></i>2013</span>
+          <span><i class="fas fa-tachometer-alt"></i>51,550 miles</span>
+          <span><i class="fas fa-cog"></i>Automatic</span>
+          <span><i class="fas fa-gas-pump"></i>Hybrid</span>
+        </div>
+        <div class="sold-label">SOLD</div>
+      </div>
+    </div>
+
+    <div class="car-card">
+      <div class="card-img-wrap">
+        <span class="badge-tag badge-red">AWAITING PREP+FRESH IMPORT+</span>
+        <div class="card-icons"><a href="#"><i class="far fa-heart"></i></a><a href="#"><i class="fas fa-random"></i></a></div>
+        <img src="https://images.67degreescdn.co.uk/8m3fR8fHuIxAqnHSbotBAjqvyjw=/fit-in/1198x898/filters:fill(0d0d0d)/247/3/429953/1732548795674498bb83f0d_ea24769975c045f9b928b9708120e79c.jpg" alt="Volkswagen Touareg" loading="lazy" />
+      </div>
+      <div class="card-body">
+        <div class="car-name">Volkswagen Passat</div>
+        <div class="car-spec">3.6 FSI V6 R36 DSG 4Motion Euro 5 5dr</div>
+        <div class="car-details">
+          <span><i class="fas fa-calendar-alt"></i>2009</span>
+          <span><i class="fas fa-tachometer-alt"></i>42,237 miles</span>
+          <span><i class="fas fa-cog"></i>Automatic</span>
+          <span><i class="fas fa-gas-pump"></i>petrol</span>
+        </div>
+        <div class="sold-label">SOLD</div>
+      </div>
+    </div>
+
+    <div class="car-card">
+      <div class="card-img-wrap">
+        <span class="badge-tag badge-green">WINGBACK✅LOWER ROAD TAX✅FSH✅</span>
+        <div class="card-icons"><a href="#"><i class="far fa-heart"></i></a><a href="#"><i class="fas fa-random"></i></a></div>
+        <img src="https://images.67degreescdn.co.uk/hw-ByAeYJ-5YrOZtBX27wJ15GJY=/fit-in/1198x898/filters:fill(0d0d0d)/247/3/492852/1750082734685024aec578e_c1a3f724-40bf-11f0-b7b7-1646053aaf43.jpeg" alt="Volkswagen Golf" loading="lazy" />
+      </div>
+      <div class="card-body">
+        <div class="car-name">Volkswagen Golf</div>
+        <div class="car-spec">R 2.0 DSG (Wingback) DCC</div>
+        <div class="car-details">
+          <span><i class="fas fa-calendar-alt"></i>2010</span>
+          <span><i class="fas fa-tachometer-alt"></i>39,200 miles</span>
+          <span><i class="fas fa-cog"></i>Automatic</span>
+          <span><i class="fas fa-gas-pump"></i>petrol</span>
+        </div>
+        <div class="sold-label">SOLD</div>
+      </div>
+    </div>
+
+    <div class="car-card">
+      <div class="card-img-wrap">
+        <span class="badge-tag badge-green">
+SUNROOF✔CAPTAIN SEATS✔V6✔ULEZ</span>
+        <div class="card-icons"><a href="#"><i class="far fa-heart"></i></a><a href="#"><i class="fas fa-random"></i></a></div>
+        <img src="https://images.67degreescdn.co.uk/rBZbykY9dkqLPmzTUoCsRV-9T28=/fit-in/1198x898/filters:fill(0d0d0d)/247/3/492843/1750769644685a9fec85201_e470cf7e-26ad-11f0-807d-1646053aaf43.jpeg" alt="Toyota Highlander" loading="lazy" />
+      </div>
+      <div class="card-body">
+        <div class="car-name">Toyota Alphard</div>
+        <div class="car-spec">Toyota Alphard L Package V6</div>
+        <div class="car-details">
+          <span><i class="fas fa-calendar-alt"></i>2012</span>
+          <span><i class="fas fa-tachometer-alt"></i>76,750 miles</span>
+          <span><i class="fas fa-cog"></i>Automatic</span>
+          <span><i class="fas fa-gas-pump"></i>Petrol</span>
+        </div>
+        <div class="sold-label">SOLD</div>
+      </div>
+    </div>
+
+    <div class="car-card">
+      <div class="card-img-wrap">
+        <span class="badge-tag badge-orange">GOLDEN EYES II✅ULEZ✅7 SEATER✅</span>
+        <div class="card-icons"><a href="#"><i class="far fa-heart"></i></a><a href="#"><i class="fas fa-random"></i></a></div>
+        <img src="https://images.67degreescdn.co.uk/nLfSSh6bnpclhDbuKbgsjU4YOQI=/fit-in/1198x898/filters:fill(0d0d0d)/247/3/450085/174230771767d98185b2e46_69bef0b447e64c658f98626076d6eb68.jpg" alt="Toyota Vellfire" loading="lazy" />
+      </div>
+      <div class="card-body">
+        <div class="car-name">Toyota Vellfire</div>
+        <div class="car-spec">Golden eyes II edition</div>
+        <div class="car-details">
+          <span><i class="fas fa-calendar-alt"></i>2014</span>
+          <span><i class="fas fa-tachometer-alt"></i>85,998 miles</span>
+          <span><i class="fas fa-cog"></i>Automatic</span>
+          <span><i class="fas fa-gas-pump"></i>petrol</span>
+        </div>
+        <div class="sold-label">SOLD</div>
+      </div>
+    </div>
+
+    <div class="car-card">
+      <div class="card-img-wrap">
+        <span class="badge-tag badge-red">V8✅GTS✅LHD✅ULEZ✅SUNROOF✅</span>
+        <div class="card-icons"><a href="#"><i class="far fa-heart"></i></a><a href="#"><i class="fas fa-random"></i></a></div>
+        <img src="https://images.67degreescdn.co.uk/x-3rU25EopXsQVWvk7PdjvPkzUE=/fit-in/1198x898/filters:fill(0d0d0d)/247/3/450482/173919084167a9f239d3437_0778825d6d974ea5b060befee59e083c.jpg" alt="Volkswagen Golf" loading="lazy" />
+      </div>
+      <div class="card-body">
+        <div class="car-name">Porsche Cayenne</div>
+        <div class="car-spec">
+4.8 GTS TiptronicS 4WD</div>
+        <div class="car-details">
+          <span><i class="fas fa-calendar-alt"></i>2010</span>
+          <span><i class="fas fa-tachometer-alt"></i>94,836 miles</span>
+          <span><i class="fas fa-cog"></i>Automatic</span>
+          <span><i class="fas fa-gas-pump"></i>petrol</span>
+        </div>
+        <div class="sold-label">SOLD</div>
+      </div>
+    </div>
+
+    <div class="car-card">
+      <div class="card-img-wrap">
+        <span class="badge-tag badge-orange">✔20” ALLOYS✔BODYKIT✔SUNROOFS</span>
+        <div class="card-icons"><a href="#"><i class="far fa-heart"></i></a><a href="#"><i class="fas fa-random"></i></a></div>
+        <img src="https://images.67degreescdn.co.uk/Ag_fw3ztbv87T5Ly_omJ_2NMUfk=/fit-in/1198x898/filters:fill(0d0d0d)/247/3/474799/174505983668037ffc7de0d_3e0dd172d9fc4abe841abff4837916af.jpg" alt="Volkswagen Passat" loading="lazy" />
+      </div>
+      <div class="card-body">
+        <div class="car-name">Volkswagen Passat</div>
+        <div class="car-spec">+RARE+GRADE 4+BODY KIT+STUNNING+</div>
+        <div class="car-details">
+          <span><i class="fas fa-calendar-alt"></i>2013</span>
+          <span><i class="fas fa-tachometer-alt"></i>87,669 miles</span>
+          <span><i class="fas fa-cog"></i>Automatic</span>
+        </div>
+        <div class="sold-label">SOLD</div>
+      </div>
+    </div>
+
+    <div class="car-card">
+      <div class="card-img-wrap">
+        <span class="badge-tag badge-green">
+⭐W12-650 CONCEPT REPLICA CAR⭐</span>
+        <div class="card-icons"><a href="#"><i class="far fa-heart"></i></a><a href="#"><i class="fas fa-random"></i></a></div>
+        <img src="https://images.67degreescdn.co.uk/w1vKELetZ0iqr2fUtmUhrMCOMBo=/fit-in/1198x898/filters:fill(0d0d0d)/247/3/473007/174621812268152c8a29ad4_2463cee0300649a9944a9168f3aa1780.jpg" alt="Toyota Vellfire" loading="lazy" />
+      </div>
+      <div class="card-body">
+        <div class="car-name">volkswagen golf</div>
+        <div class="car-spec">
+2.0 TSI R DSG 4Motion Euro 5 5dr</div>
+        <div class="car-details">
+          <span><i class="fas fa-calendar-alt"></i>2010</span>
+          <span><i class="fas fa-tachometer-alt"></i>49,900 miles</span>
+          <span><i class="fas fa-cog"></i>Automatic</span>
+          <span><i class="fas fa-gas-pump"></i>petrol</span>
+        </div>
+        <div class="sold-label">SOLD</div>
+      </div>
+    </div>
+
+    <div class="car-card">
+      <div class="card-img-wrap">
+        <span class="badge-tag badge-red">GRADE4B✅4WD✅2KEYS✅WAX OIL✅ULEZ</span>
+        <div class="card-icons"><a href="#"><i class="far fa-heart"></i></a><a href="#"><i class="fas fa-random"></i></a></div>
+        <img src="https://images.67degreescdn.co.uk/9c3A07ktPRYitJVOdYEnMwStF4Y=/fit-in/1198x898/filters:fill(0d0d0d)/247/3/441851/17380030816797d289b3642_f56ea3aa119b411f98f1fb1230215da5.jpg" alt="Porsche Cayenne" loading="lazy" />
+      </div>
+      <div class="card-body">
+        <div class="car-name">Nissan Elgrand</div>
+        <div class="car-spec">
+HIGHWAY STAR+GRADE 4B+4WD+WAX OIL+</div>
+        <div class="car-details">
+          <span><i class="fas fa-calendar-alt"></i>2013</span>
+          <span><i class="fas fa-tachometer-alt"></i>70,000 miles</span>
+          <span><i class="fas fa-cog"></i>Automatic</span>
+          <span><i class="fas fa-gas-pump"></i>petrol</span>
+        </div>
+        <div class="sold-label">SOLD</div>
+      </div>
+    </div>
+
+    <div class="car-card">
+      <div class="card-img-wrap">
+        <span class="badge-tag badge-green">LOW TAX✅V6✅DSG✅LEATHERS✅</span>
+        <div class="card-icons"><a href="#"><i class="far fa-heart"></i></a><a href="#"><i class="fas fa-random"></i></a></div>
+        <img src="https://images.67degreescdn.co.uk/_hscwh6oKgCRsP1BCRXE1jADDUw=/fit-in/1198x898/filters:fill(0d0d0d)/247/3/438088/17355879146772f84a8337c_8817190104fd45489b1604287dae2d04.jpg" alt="Toyota Highlander" loading="lazy" />
+      </div>
+      <div class="card-body">
+        <div class="car-name">Volkswagen Passat</div>
+        <div class="car-spec">
+3.6 FSI V6 R36 DSG 4Motion Euro 5 5dr</div>
+        <div class="car-details">
+          <span><i class="fas fa-calendar-alt"></i>2009</span>
+          <span><i class="fas fa-tachometer-alt"></i>42,207 miles</span>
+          <span><i class="fas fa-cog"></i>Automatic</span>
+          <span><i class="fas fa-gas-pump"></i>petrol</span>
+        </div>
+        <div class="sold-label">SOLD</div>
+      </div>
+    </div>
+
+    <div class="car-card">
+      <div class="card-img-wrap">
+        <span class="badge-tag badge-orange">ULEZ✅VELLFIRE✅7 SEATS✅</span>
+        <div class="card-icons"><a href="#"><i class="far fa-heart"></i></a><a href="#"><i class="fas fa-random"></i></a></div>
+        <img src="https://images.67degreescdn.co.uk/o8mKVRaIVOrkoAQ-AofC5khzTcc=/fit-in/1198x898/filters:fill(0d0d0d)/247/3/437396/1737151567678ad44fc8201_577af58b06a441a3a5f56933b9a4ac74.jpg" alt="Toyota Vellfire" loading="lazy" />
+      </div>
+      <div class="card-body">
+        <div class="car-name">Volkswagen Tiguan</div>
+        <div class="car-spec">2.0 TDI SE Navigation Euro 6 (s/s) 5dr</div>
+        <div class="car-details">
+          <span><i class="fas fa-calendar-alt"></i>2018</span>
+          <span><i class="fas fa-tachometer-alt"></i>76,750 miles</span>
+          <span><i class="fas fa-cog"></i>Manual</span>
+          <span><i class="fas fa-gas-pump"></i>Diesel</span>
+        </div>
+        <div class="sold-label">SOLD</div>
+      </div>
+    </div>
+
+    <div class="car-card">
+      <div class="card-img-wrap">
+        <span class="badge-tag badge-green">BMW 5 SERIES✅M SPORT✅</span>
+        <div class="card-icons"><a href="#"><i class="far fa-heart"></i></a><a href="#"><i class="fas fa-random"></i></a></div>
+        <img src="https://images.67degreescdn.co.uk/UpRujLkjCcylCmtRH_ip7zHmHKo=/fit-in/1198x898/filters:fill(0d0d0d)/247/3/429568/174087900267c3b49aed2e6_0e06dc68815d4d5bbc70d2923dcab626.jpg" alt="BMW 5 Series" loading="lazy" />
+      </div>
+      <div class="card-body">
+        <div class="car-name">Audi A6</div>
+        <div class="car-spec">
+2.0 TFSI Tiptronic Euro 5 (s/s) 4dr</div>
+        <div class="car-details">
+          <span><i class="fas fa-calendar-alt"></i>2013</span>
+          <span><i class="fas fa-tachometer-alt"></i>40,000 miles</span>
+          <span><i class="fas fa-cog"></i>Automatic</span>
+          <span><i class="fas fa-gas-pump"></i>saloon</span>
+        </div>
+        <div class="sold-label">SOLD</div>
+      </div>
+    </div>
+
+    <div class="car-card">
+      <div class="card-img-wrap">
+        <span class="badge-tag badge-red">ULEZ✅SUNROOF✅LEATHERS✅</span>
+        <div class="card-icons"><a href="#"><i class="far fa-heart"></i></a><a href="#"><i class="fas fa-random"></i></a></div>
+        <img src="https://images.67degreescdn.co.uk/0p8c0Y2okW4ib4ZlQXWFlW2kCDs=/fit-in/1198x898/filters:fill(0d0d0d)/247/3/424502/174443528667f9f85664e4d_2aa7249a355049a49eeeb34d1b0ed5ef.jpg" alt="Audi A6" loading="lazy" />
+      </div>
+      <div class="card-body">
+        <div class="car-name">Audi A6</div>
+        <div class="car-spec">2.0 TDI Ultra SE Executive 4dr S Tronic</div>
+        <div class="car-details">
+          <span><i class="fas fa-calendar-alt"></i>2016</span>
+          <span><i class="fas fa-tachometer-alt"></i>46,300 miles</span>
+          <span><i class="fas fa-cog"></i>Automatic</span>
+          <span><i class="fas fa-gas-pump"></i>Diesel</span>
+        </div>
+        <div class="car-price">£14,990</div>
+        <div class="sold-label">SOLD</div>
+      </div>
+    </div>
+
+    <div class="car-card">
+      <div class="card-img-wrap">
+        <span class="badge-tag badge-green">ULEZ✅HYBRID✅R CAMERA✅</span>
+        <div class="card-icons"><a href="#"><i class="far fa-heart"></i></a><a href="#"><i class="fas fa-random"></i></a></div>
+        <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=439&h=329&fit=crop" alt="Toyota Prius" loading="lazy" />
+      </div>
+      <div class="card-body">
+        <div class="car-name">BMW 6</div>
+        <div class="car-spec">3.0 640i M Sport Saloon 4dr Petrol Auto</div>
+        <div class="car-details">
+          <span><i class="fas fa-calendar-alt"></i>2013</span>
+          <span><i class="fas fa-tachometer-alt"></i>87,011 miles</span>
+          <span><i class="fas fa-cog"></i>Automatic</span>
+          <span><i class="fas fa-gas-pump"></i>petrol</span>
+        </div>
+        <div class="sold-label">SOLD</div>
+      </div>
+    </div>
+
+    <div class="car-card">
+      <div class="card-img-wrap">
+        <span class="badge-tag badge-orange">ULEZ✅ALPHARD✅7 SEATS✅</span>
+        <div class="card-icons"><a href="#"><i class="far fa-heart"></i></a><a href="#"><i class="fas fa-random"></i></a></div>
+        <img src="https://images.67degreescdn.co.uk/ibVvc0IBgniVnKNp1AsPrZ2Pi5U=/fit-in/1198x898/filters:fill(0d0d0d)/247/3/531483/ed8b2fe2ec53b15ad341a50a2dab448459c0e888_-eco_cars_motor_company-i-adb318ea-d443-11f0-884d-1646053aaf43.jpeg" />
+      </div>
+      <div class="card-body">
+        <div class="car-name">Audi a6 Allroad</div>
+        <div class="car-spec">3.0 TFSI V6 Estate 5dr Petrol S Tronic quattro Euro 5 (s/s) (310 ps)</div>
+        <div class="car-details">
+          <span><i class="fas fa-calendar-alt"></i>2012</span>
+          <span><i class="fas fa-tachometer-alt"></i>59,369 miles</span>
+          <span><i class="fas fa-cog"></i>Automatic</span>
+          <span><i class="fas fa-gas-pump"></i>Petrol</span>
+        </div>
+        <div class="car-price">£11,490</div>
+        <div class="sold-label">SOLD</div>
+      </div>
+    </div>
+
+    <div class="car-card">
+      <div class="card-img-wrap">
+        <span class="badge-tag badge-green">ULEZ✅NISSAN✅7 SEATS✅</span>
+        <div class="card-icons"><a href="#"><i class="far fa-heart"></i></a><a href="#"><i class="fas fa-random"></i></a></div>
+        <img src="https://images.67degreescdn.co.uk/YbJc-CtEZX9dmIDUZKH4AizdhHY=/fit-in/1198x898/filters:fill(0d0d0d)/247/3/429567/174146151367cc98095605d_f9acfa2e2e8241d6ba3a0e57d5b9fa7e.jpg" alt="Nissan Elgrand" loading="lazy" />
+      </div>
+      <div class="card-body">
+        <div class="car-name">Toyota Noah</div>
+        <div class="car-spec"></div>Hybird 7 Seaters
+        <div class="car-details">
+          <span><i class="fas fa-calendar-alt"></i>2014</span>
+          <span><i class="fas fa-tachometer-alt"></i>94,958 miles</span>
+          <span><i class="fas fa-cog"></i>Automatic</span>
+        </div>
+        <div class="sold-label">SOLD</div>
+      </div>
+    </div>
+
+    <div class="car-card">
+      <div class="card-img-wrap">
+        <span class="badge-tag badge-red">ULEZ✅HYBRID✅7 SEATS✅LEATHERS✅</span>
+        <div class="card-icons"><a href="#"><i class="far fa-heart"></i></a><a href="#"><i class="fas fa-random"></i></a></div>
+        <img src="https://images.67degreescdn.co.uk/owYKLJNEsaesNfPjjiSSUYgBe5s=/fit-in/1198x898/filters:fill(0d0d0d)/247/3/430038/17328140016748a4b1ef010_acdd3bc392a74330bc322c67bf20b7cb.jpg" />
+      </div>
+      <div class="card-body">
+        <div class="car-name">Volkswagen Golf</div>
+        <div class="car-spec">3.2 V6 R32 DSG 4Motion 5dr</div>
+        <div class="car-details">
+          <span><i class="fas fa-calendar-alt"></i>2007</span>
+          <span><i class="fas fa-tachometer-alt"></i>47,784 miles</span>
+          <span><i class="fas fa-cog"></i>Automatic</span>
+          <span><i class="fas fa-gas-pump"></i>petrol</span>
+        </div>
+        <div class="sold-label">SOLD</div>
+      </div>
+    </div>
+
+    <div class="car-card">
+      <div class="card-img-wrap">
+        <span class="badge-tag badge-green">AUDI✅S LINE✅FULL SPEC✅</span>
+        <div class="card-icons"><a href="#"><i class="far fa-heart"></i></a><a href="#"><i class="fas fa-random"></i></a></div>
+        <img src="https://images.67degreescdn.co.uk/uBnRMTfG2DfmicCRnCEBgRZQkjw=/fit-in/1198x898/filters:fill(0d0d0d)/247/3/429285/174227535867d9031e9e398_5208d62f385549f39d5cbc24a239a6ca.jpg" alt="Audi A6 Avant" loading="lazy" />
+      </div>
+      <div class="card-body">
+        <div class="car-name">Audi A3 </div>
+        <div class="car-spec">1.4 TFSI CoD SE Sportback S Tronic Euro 6 (s/s) 5dr</div>
+        <div class="car-details">
+          <span><i class="fas fa-calendar-alt"></i>2014</span>
+          <span><i class="fas fa-tachometer-alt"></i>44,842 miles</span>
+          <span><i class="fas fa-cog"></i>Automatic</span>
+          <span><i class="fas fa-gas-pump"></i>petrol</span>
+        </div>
+        <div class="sold-label">SOLD</div>
+      </div>
+    </div>
+
+    <div class="car-card">
+      <div class="card-img-wrap">
+        <span class="badge-tag badge-orange">ULEZ✅HYBRID✅7 SEATS✅</span>
+        <div class="card-icons"><a href="#"><i class="far fa-heart"></i></a><a href="#"><i class="fas fa-random"></i></a></div>
+        <img src="https://images.67degreescdn.co.uk/0VVWz_u3JF94dch-FXPmmAideRI=/fit-in/1198x898/filters:fill(0d0d0d)/247/3/396468/174250575967dc871f2f51c_0429dd07d2db4c26abd89a06ec4c4d16.jpg" alt="Toyota Prius Plus" loading="lazy" />
+      </div>
+      <div class="card-body">
+        <div class="car-name">Toyota Vellfire</div>
+        <div class="car-spec">V6 sunroof</div>
+        <div class="car-details">
+          <span><i class="fas fa-calendar-alt"></i>2008</span>
+          <span><i class="fas fa-tachometer-alt"></i>54,649 miles</span>
+          <span><i class="fas fa-cog"></i>Automatic</span>
+          <span><i class="fas fa-gas-pump"></i>petrol</span>
+        </div>
+        <div class="sold-label">SOLD</div>
+      </div>
+    </div>
+
+    <div class="car-card">
+      <div class="card-img-wrap">
+        <span class="badge-tag badge-green">VOLVO XC90✅7 SEATS✅FULL SPEC✅</span>
+        <div class="card-icons"><a href="#"><i class="far fa-heart"></i></a><a href="#"><i class="fas fa-random"></i></a></div>
+        <img src="https://images.67degreescdn.co.uk/K0F7OT97WKEB9NkbCEDjXAnKoCM=/fit-in/1198x898/filters:fill(0d0d0d)/247/3/492839/17506854696859571d31b26_d104e9c8-2745-11f0-9da0-1646053aaf43.jpeg" />
+      </div>
+      <div class="card-body">
+        <div class="car-name">Nissan Elgrand</div>
+        <div class="car-spec">
+3.5+HIGHWAY STAR+GRADE 4+WARRANTED MILES</div>
+        <div class="car-details">
+          <span><i class="fas fa-calendar-alt"></i>2007</span>
+          <span><i class="fas fa-tachometer-alt"></i>44,967 miles</span>
+          <span><i class="fas fa-cog"></i>Automatic</span>
+          <span><i class="fas fa-gas-pump"></i>Petrol</span>
+        </div>
+        <div class="sold-label">SOLD</div>
+      </div>
+    </div>
+
+    <div class="car-card">
+      <div class="card-img-wrap">
+        <span class="badge-tag badge-red">ULEZ✅VOLVO✅FULL HISTORY✅</span>
+        <div class="card-icons"><a href="#"><i class="far fa-heart"></i></a><a href="#"><i class="fas fa-random"></i></a></div>
+        <img src="https://images.67degreescdn.co.uk/6YgYCHPIcO7ttCnLMwyWhebysfc=/fit-in/1198x898/filters:fill(0d0d0d)/247/3/458789/174134607567cad51b57b38_dbde540aac454e49b1e653d3bdddc33c.jpg" alt="Citroen Grand C4 Picasso" loading="lazy" />
+      </div>
+      <div class="card-body">
+        <div class="car-name">Toyota Estima </div>
+        <div class="car-details">
+          <span><i class="fas fa-calendar-alt"></i>2014</span>
+          <span><i class="fas fa-tachometer-alt"></i>63,000 miles</span>
+          <span><i class="fas fa-cog"></i>Automatic</span>
+          <span><i class="fas fa-gas-pump"></i>Petrol</span>
+        </div>
+        <div class="sold-label">SOLD</div>
+      </div>
+    </div>
+
+    <div class="car-card">
+      <div class="card-img-wrap">
+        <span class="badge-tag badge-green">ULEZ✅NISSAN SERENA✅8 SEATS✅</span>
+        <div class="card-icons"><a href="#"><i class="far fa-heart"></i></a><a href="#"><i class="fas fa-random"></i></a></div>
+        <img src="https://images.67degreescdn.co.uk/tD8Ly13tA_j7A_XQ3M9CIXU1anM=/fit-in/1198x898/filters:fill(0d0d0d)/247/3/415342/174590040968105379193a5_360ffebf8318423a9e71c91d9cd9cfc7.jpg" />
+      </div>
+      <div class="card-body">
+        <div class="car-name">Audi A3</div>
+        <div class="car-spec">
+TFSI Sportback Tronic quattro</div>
+        <div class="car-details">
+          <span><i class="fas fa-calendar-alt"></i>2014</span>
+          <span><i class="fas fa-tachometer-alt"></i>53,538 miles</span>
+          <span><i class="fas fa-cog"></i>Automatic</span>
+          <span><i class="fas fa-gas-pump"></i>petrol</span>
+        </div>
+        <div class="sold-label">SOLD</div>
+      </div>
+    </div>
+
+    <div class="car-card">
+      <div class="card-img-wrap">
+        <span class="badge-tag badge-orange">ULEZ✅FULL SPEC✅LEATHERS✅</span>
+        <div class="card-icons"><a href="#"><i class="far fa-heart"></i></a><a href="#"><i class="fas fa-random"></i></a></div>
+        <img src="https://images.67degreescdn.co.uk/u9lA-JaKCpuezVaZCli7IH6G8Fg=/fit-in/1198x898/filters:fill(0d0d0d)/247/3/430476/17326949726746d3bc8b9f5_75587a2549a640da9efa5af29a5ebff7.jpg" />
+      </div>
+      <div class="card-body">
+        <div class="car-name">Volkswagen Golf</div>
+        <div class="car-spec">
+1.4 TSI BlueMotion Tech SE DSG Euro 5 (s/s) 5dr</div>
+        <div class="car-details">
+          <span><i class="fas fa-calendar-alt"></i>2014</span>
+          <span><i class="fas fa-tachometer-alt"></i>60,926 miles</span>
+          <span><i class="fas fa-cog"></i>Automatic</span>
+          <span><i class="fas fa-gas-pump"></i>petrol</span>
+        </div>
+        <div class="sold-label">SOLD</div>
+      </div>
+    </div>
+
+    <div class="car-card">
+      <div class="card-img-wrap">
+        <span class="badge-tag badge-green">VOLKSWAGEN GOLF✅LEATHERS✅</span>
+        <div class="card-icons"><a href="#"><i class="far fa-heart"></i></a><a href="#"><i class="fas fa-random"></i></a></div>
+        <img src="https://images.67degreescdn.co.uk/yktURMeVvmGMJG11P8-W27jB4bU=/fit-in/1198x898/filters:fill(0d0d0d)/247/3/413045/172799992666ff2fb63ed06_5ad9eaeb172b4017a3d2f862fadb04df.jpg" />
+      </div>
+      <div class="card-body">
+        <div class="car-name">Volvo XC60</div>
+        <div class="car-spec">
+2.0 R-Design Powershift</div>
+        <div class="car-details">
+          <span><i class="fas fa-calendar-alt"></i>2013</span>
+          <span><i class="fas fa-tachometer-alt"></i>57,326 miles</span>
+          <span><i class="fas fa-cog"></i>Automatic</span>
+          <span><i class="fas fa-gas-pump"></i>petrol</span>
+        </div>
+        <div class="sold-label">SOLD</div>
+      </div>
+    </div>
+
+    <div class="car-card">
+      <div class="card-img-wrap">
+        <span class="badge-tag badge-red">ULEZ✅ALPHARD✅8 SEATS✅</span>
+        <div class="card-icons"><a href="#"><i class="far fa-heart"></i></a><a href="#"><i class="fas fa-random"></i></a></div>
+        <img src="https://images.67degreescdn.co.uk/lMAuEZDdx4gleYAK7umTv483IBE=/fit-in/1198x898/filters:fill(0d0d0d)/247/3/431019/17334862446752e6a478c11_c832e37ab460442999c9ee93fbdaa157.jpg" />
+      </div>
+      <div class="card-body">
+        <div class="car-name">Volkswagen Golf</div>
+        <div class="car-spec">
+1.4 TSI BlueMotion Tech Match DSG Euro 5 (s/s) 5dr</div>
+        <div class="car-details">
+          <span><i class="fas fa-calendar-alt"></i>2014</span>
+          <span><i class="fas fa-tachometer-alt"></i>59,495 miles</span>
+          <span><i class="fas fa-cog"></i>Automatic</span>
+          <span><i class="fas fa-gas-pump"></i>Petrol</span>
+        </div>
+        <div class="sold-label">SOLD</div>
+      </div>
+    </div>
+
+    <div class="car-card">
+      <div class="card-img-wrap">
+        <span class="badge-tag badge-green">RENAULT MEGANE✅LEATHERS✅</span>
+        <div class="card-icons"><a href="#"><i class="far fa-heart"></i></a><a href="#"><i class="fas fa-random"></i></a></div>
+        <img src="https://images.67degreescdn.co.uk/vt8SXOpK9eRfvsKFvirZrKCUTSY=/fit-in/1198x898/filters:fill(0d0d0d)/247/3/459349/174719061368240355a48f8_e5909d8737de4cd0a200fe5838f522fe.jpg" />
+      </div>
+      <div class="card-body">
+        <div class="car-name">Citroen Grand C4 Picasso</div>
+        <div class="car-spec">
+1.6 BlueHDi VTR+ EAT6 Euro 6 (s/s) 5dr</div>
+        <div class="car-details">
+          <span><i class="fas fa-calendar-alt"></i>2015</span>
+          <span><i class="fas fa-tachometer-alt"></i>45,000 miles</span>
+          <span><i class="fas fa-cog"></i>Automatic</span>
+          <span><i class="fas fa-gas-pump"></i>Diesel</span>
+        </div>
+        <div class="sold-label">SOLD</div>
+      </div>
+    </div>
+
+    <div class="car-card">
+      <div class="card-img-wrap">
+        <span class="badge-tag badge-orange">TOYOTA VOXY✅HYBRID✅7 SEATS✅</span>
+        <div class="card-icons"><a href="#"><i class="far fa-heart"></i></a><a href="#"><i class="fas fa-random"></i></a></div>
+        <img src="https://images.67degreescdn.co.uk/HTBNu1R9ZW4ab7dcjUSzZOVRi38=/fit-in/1198x898/filters:fill(0d0d0d)/247/3/430986/173455747467633f225ed3c_353f9622bd16454abd4620657019c354.jpg" />
+      </div>
+      <div class="card-body">
+        <div class="car-name">Nissan Serena</div>
+        <div class="car-spec">
+2.0 Petrol Hybrid 8 Seater</div>
+        <div class="car-details">
+          <span><i class="fas fa-calendar-alt"></i>2013</span>
+          <span><i class="fas fa-tachometer-alt"></i>66,057 miles</span>
+          <span><i class="fas fa-cog"></i>Automatic</span>
+          <span><i class="fas fa-gas-pump"></i>Hybrid</span>
+        </div>
+        <div class="sold-label">SOLD</div>
+      </div>
+    </div>
+
+    <div class="car-card">
+      <div class="card-img-wrap">
+        <span class="badge-tag badge-green">MERCEDES✅C CLASS✅AMG LINE✅</span>
+        <div class="card-icons"><a href="#"><i class="far fa-heart"></i></a><a href="#"><i class="fas fa-random"></i></a></div>
+        <img src="https://images.67degreescdn.co.uk/5ApQ-CLzPKY8IHSLCeZFdITQ4jI=/fit-in/1198x898/filters:fill(0d0d0d)/247/3/444686/17376503126792708843d09_d8704c8754d84c1087d63b802e0d5beb.jpg" />
+      </div>
+      <div class="card-body">
+        <div class="car-name">Ford Kuga </div>
+        <div class="car-spec">
+2.0 TDCi EcoBlue ST-Line AWD Euro 6 (s/s) 5dr</div>
+        <div class="car-details">
+          <span><i class="fas fa-calendar-alt"></i>2017</span>
+          <span><i class="fas fa-tachometer-alt"></i>117,496 miles</span>
+          <span><i class="fas fa-cog"></i>Manual</span>
+          <span><i class="fas fa-gas-pump"></i>Diesel</span>
+        </div>
+        <div class="sold-label">SOLD</div>
+      </div>
+    </div>
+
+    <div class="car-card">
+      <div class="card-img-wrap">
+        <span class="badge-tag badge-red">VAUXHALL VIVARO✅7 SEATS✅</span>
+        <div class="card-icons"><a href="#"><i class="far fa-heart"></i></a><a href="#"><i class="fas fa-random"></i></a></div>
+        <img src="https://images.67degreescdn.co.uk/t36vEMThjVAupH-39KU3H6TnPms=/fit-in/1198x898/filters:fill(0d0d0d)/247/3/430704/173567925867745d1ae13ef_bc81c517f2c64b589abfed1720f39450.jpg" />
+      </div>
+      <div class="card-body">
+        <div class="car-name">Audi A1</div>
+        <div class="car-spec">
+1.4 TFSI Sport S Tronic Euro 5 (s/s) 3dr</div>
+        <div class="car-details">
+          <span><i class="fas fa-calendar-alt"></i>2012</span>
+          <span><i class="fas fa-tachometer-alt"></i>43,700 miles</span>
+          <span><i class="fas fa-cog"></i>Automatic</span>
+          <span><i class="fas fa-gas-pump"></i>petrol</span>
+        </div>
+        <div class="sold-label">SOLD</div>
+      </div>
+    </div>
+
+  </div><!-- /cars-grid -->
+
+  <!-- Pagination -->
+  <div class="pagination-bar">
+    <div class="pagination-info">Currently displaying 1 – 30 of 148</div>
+    <div class="pagination-links">
+      <a href="#" class="active">1</a>
+      <a href="#">2</a>
+      <a href="#">3</a>
+      <a href="#" class="next-btn">Next ›</a>
+    </div>
+  </div>
+
+</div><!-- /main-content -->
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-6 col-md-3">
+        <h6>Explore</h6>
+        <ul>
+          <li><a href="#">Home</a></li><li><a href="#">New Cars</a></li><li><a href="#">Used Cars</a></li>
+          <li><a href="#">Sold Cars</a></li><li><a href="#">Contact</a></li>
+          <li><a href="#">Complaints Policy</a></li><li><a href="#">Compliance Document</a></li>
+          <li><a href="#">Sitemap</a></li><li><a href="#">Disclaimer</a></li>
+          <li><a href="#">Privacy Policy</a></li><li><a href="#">Cookie Preferences</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-3">
+        <h6>Manufacturers</h6>
+        <ul>
+          <li><a href="#">Toyota</a></li><li><a href="#">Audi</a></li><li><a href="#">Ford</a></li>
+          <li><a href="#">Mercedes-Benz</a></li><li><a href="#">Citroën</a></li><li><a href="#">Nissan</a></li>
+          <li><a href="#">Honda</a></li><li><a href="#">Seat</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3">
+        <h6>Get In Touch</h6>
+        <div class="footer-contact">
+          <div><i class="fas fa-map-marker-alt"></i><strong style="color:#fff">View Locations</strong></div>
+          <div class="mt-2"><i class="fas fa-building"></i><span>Eco Cars Motor Company (London)</span></div>
+          <div><a href="tel:01144372786"><i class="fas fa-phone-alt"></i>0114 437 2786</a></div>
+          <div class="mt-2"><i class="fas fa-building"></i><span>Eco Cars Motor Company (Yorkshire)</span></div>
+          <div><a href="tel:01144372786"><i class="fas fa-phone-alt"></i>0114 437 2786</a></div>
+          <a href="#" class="whatsapp-btn"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <h6>Connect with us</h6>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="mt-5 pt-4" style="border-top:1px solid #2a2a2a;font-size:11px;color:#bdbaba;line-height:1.8">
+      <p>Eco Cars Motor Company Ltd (FRN 1055225) is an Introducer Appointed Representative of Jigsaw Finance Limited, which is authorised and regulated by the Financial Conduct Authority. FRN 679612.</p>
+      <br><p class="mt-2"><strong style="color:#ada9a9">Address:</strong> 174 Fitzwilliam Road, Rotherham, South Yorkshire, S65 1QA<br><br>
+      <strong style="color:#afabab">Company registration number:</strong> 11123456789 | Company registered in England and Wales.</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <div class="d-flex flex-column flex-md-row align-items-center justify-content-between gap-2">
+        <div>Website by<br><a href="#"><strong>sixtyseven°</strong></a></div>
+        <div>© 2026 All Rights Reserved</div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/441144372786" class="wa-float" target="_blank">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<script src="soldcars.js"></script>
+</body>
+</html>

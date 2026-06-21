@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Eco Cars Motor Company</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<!-- TOP BAR -->
+<div class="top-bar d-none d-md-block">
+  <div class="container-fluid px-4">
+    <div class="d-flex align-items-center justify-content-between">
+      <div class="d-flex align-items-center gap-3">
+        <p class="mb-0">Eco Cars Motor Company (London):</p>
+        <a href="#"><i class="fas fa-phone-alt me-1"></i> 0114 437 2786</a>
+        <span class="text-muted">|</span>
+        <p class="mb-0">Eco Cars Motor Company (Yorkshire):</p>
+        <a href="#"><i class="fas fa-phone-alt me-1"></i> 0114 437 2786</a>
+        <span class="text-muted">|</span>
+        <a href="#"><i class="fab fa-whatsapp me-1" style="color:#25d366"></i> WhatsApp</a>
+        <span class="text-muted">|</span>
+        <a href="#"><i class="fas fa-map-marker-alt me-1"></i> View Locations</a>
+      </div>
+      <div class="d-flex align-items-center gap-2">
+        <a href="#" class="contact-btn">Connect with us</a>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg main-nav">
+  <div class="container-fluid px-4">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+      <div class="brand-text">
+        <img src="https://images.67degreescdn.co.uk/h7nXr0mK2U3nHuY0NLPhdIMoTh0=/fit-in/150x64/filters:no_upscale()/247/1/d5bf8d4427b57b960d86_eco-cars-motor-company.png" srcset="https://images.67degreescdn.co.uk/h7nXr0mK2U3nHuY0NLPhdIMoTh0=/fit-in/150x64/filters:no_upscale()/247/1/d5bf8d4427b57b960d86_eco-cars-motor-company.png 1x, https://images.67degreescdn.co.uk/JA_qgcSFiMSkCHSStkLVjH1SKAQ=/fit-in/300x128/filters:no_upscale()/247/1/d5bf8d4427b57b960d86_eco-cars-motor-company.png 2x" alt="Eco Cars Motor Company Ltd" class="eco">
+      </div>
+    </a>
+
+    <!-- Bootstrap toggler HIDDEN — side panel hamburger handles mobile -->
+    <button class="navbar-toggler d-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="used-cars.html">Used Cars</a></li>
+        <li class="nav-item"><a class="nav-link" href="soldcars.html">Sold Cars</a></li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="valueyourcar.html" data-bs-toggle="dropdown">Value Your Car</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="partexchange.html">Part Exchange</a></li>
+            <li><a class="dropdown-item" href="sellyourcar.html">Sell Your Car</a></li>
+          </ul>
+        </li>
+                <li class="nav-item"><a class="nav-link" href="finance.html">Finance</a></li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="additionalservices.html" data-bs-toggle="dropdown">Additional Services</a>
+          <ul class="dropdown-menu">
+             <a class="dropdown-item" href="warranty.html">Warranty</a>
+            <a  class="dropdown-item"href="vechilesourcing.html">vechile sourcing </a>
+          <a class="dropdown-item" href="vechileexport.html">vechile export services</a>
+          <a class="dropdown-item" href="nationwide.html">nationwide delivery</a>
+          <a class="dropdown-item" href="exportsales.html">export sales</a>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="about.html" data-bs-toggle="dropdown">About Us</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="about.html">About-us</a></li>
+            <li><a class="dropdown-item" href="japneseimports.html">japnese imports <br>explained</a></li>
+             <li><a class="dropdown-item" href="imda.html">IMDA Memmbers</a></li>
+           <li><a class="dropdown-item" href="payment.html">Payment<br>Information</a></li>
+
+
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="review.html">Reviews</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <!-- Desktop icon bar -->
+      <div class="nav-icons d-none d-lg-flex ms-3">
+        <a href="#"><i class="far fa-heart"></i></a>
+        <a href="#"><i class="fas fa-user"></i></a>
+        <a href="#" class="nav-menu-trigger"><i class="fas fa-bars"></i></a>
+      </div>
+    </div>
+
+    <!-- Mobile hamburger — ONLY this one shows on mobile -->
+    <a href="#" class="nav-menu-trigger d-lg-none ms-2" style="color:#fff;font-size:22px;padding:4px 8px;">
+      <i class="fas fa-bars"></i>
+    </a>
+  </div>
+</nav>
+
+<!-- ─── SIDE PANEL OVERLAY ─── -->
+<div id="sidePanelOverlay" class="side-overlay"></div>
+
+<!-- ─── SIDE PANEL ─── -->
+<div id="sidePanel" class="side-panel">
+  <button id="sidePanelClose" class="sp-close"><i class="fas fa-times"></i></button>
+
+  <!-- Get in touch -->
+  <div class="sp-section">
+    <h2 class="sp-heading">Get in touch</h2>
+    <p class="sp-subtext">Enquire online or visit us for personalised assistance and let us help you find a solution that meets your needs.</p>
+    <div class="sp-contact-box">
+      <p class="sp-branch">Eco Cars Motor Company (London):</p>
+      <a href="tel:01144372786" class="sp-call-btn"><i class="fas fa-phone-alt"></i> 0114 437 2786</a>
+      <p class="sp-branch mt-3">Eco Cars Motor Company (Yorkshire):</p>
+      <a href="tel:01144372786" class="sp-call-btn"><i class="fas fa-phone-alt"></i> 0114 437 2786</a>
+      <a href="https://wa.me/441144372786" class="sp-call-btn sp-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+    </div>
+  </div>
+
+  <!-- Explore -->
+  <div class="sp-section">
+    <h2 class="sp-heading">Explore</h2>
+    <div class="sp-menu">
+      <div class="sp-menu-item"><a href="index.html" class="sp-menu-link">Home</a></div>
+      <div class="sp-menu-item"><a href="used-cars.html" class="sp-menu-link">Used Cars</a></div>
+                    <div class="sp-menu-item"><a href="finance.html" class="sp-menu-link">finane</a></div>
+
+      <div class="sp-menu-item"><a href="soldcars.html" class="sp-menu-link">Sold Cars</a></div>
+      <div class="sp-menu-item has-sub">
+        <a href="valueyourcar.html" class="sp-menu-link">Value Your Car <i class="fas fa-chevron-right sp-arrow"></i></a>
+        <div class="sp-submenu">
+          <a href="partexchange.html">Part Exchange</a>
+          <a href="sellyourcar.html">Sell Your Car</a>
+        </div>
+
+      </div>
+      <div class="sp-menu-item has-sub">
+        <a href="#" class="sp-menu-link">Additional Services <i class="fas fa-chevron-right sp-arrow"></i></a>
+        <div class="sp-submenu">
+          <a href="warranty.html">Warranty</a>
+            <a href="vechilesourcing.html">vechile sourcing </a>
+          <a href="vechileexport.html">vechile export services</a>
+          <a href="nationwide.html">nationwide delivery</a>
+
+        </div>
+      </div>
+      <div class="sp-menu-item has-sub">
+        <a href="#" class="sp-menu-link">About Us <i class="fas fa-chevron-right sp-arrow"></i></a>
+        <div class="sp-submenu">
+          <li><a href="about.html">About-us</a></li>
+            <li><a  href="japneseimports.html">japnese imports <br>explained</a></li>
+             <li><a  href="imda.html">IMDA Memmbers</a></li>
+        </div>
+      </div>
+      <div class="sp-menu-item"><a href="review.html" class="sp-menu-link">Reviews</a></div>
+      <div class="sp-menu-item"><a href="contact.html" class="sp-menu-link">Contact</a></div>
+    </div>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg-overlay" style="background-image: url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=1400&q=80');"></div>
+  <div class="hero-arrow prev"><i class="fas fa-chevron-left"></i></div>
+  <div class="container hero-content">
+    <p class="welcome">Welcome to</p>
+    <h1 style="transition: opacity .3s, transform .3s;">Eco Cars Motor Company</h1>
+  </div>
+  <div class="hero-arrow next"><i class="fas fa-chevron-right"></i></div>
+
+</div>
+  <div class="hero-dots">
+    <span class="hero-dot active"></span>
+    <span class="hero-dot"></span>
+  </div>
+</section>
+<!-- SEARCH BAR -->
+<div class="search-bar-wrap">
+  <div class="search-bar-inner">
+    <div class="search-tabs-row">
+      <button class="search-tab ">Buy</button>
+      <button class="search-tab active">Sell</button>
+    </div>
+    <div class="search-form">
+      <div class="row g-2 align-items-center">
+        <div class="col-6 col-md-3 col-lg">
+          <select class="form-select">
+            <option>Any Make</option>
+            <option>Audi</option>
+              <option>citroen</option>
+             <option>Ford</option>
+            <option>Great wall </option>
+            <option>Honda</option>
+            <option>Mercedez-Benz</option>
+            <option>Mini</option>
+             <option>Mitsubushi</option>
+            <option>Nissan</option>
+             <option>Peugeot</option>
+              <option>suzuki</option>
+                <option>toyota</option>
+                <option>vauxhall</option>
+                 <option>valkswagon</option>
+                    <option>volo</option>
+
+
+
+
+          </select>
+        </div>
+        <div class="col-6 col-md-3 col-lg">
+          <select class="form-select"><option>Any Model</option></select>
+        </div>
+        <div class="col-6 col-md-3 col-lg">
+          <select class="form-select">
+            <option>Any Min Price</option>
+            <option>£1,000</option><option>£3,000</option><option>£5,000</option><option>£10,000</option>
+          </select>
+        </div>
+        <div class="col-6 col-md-3 col-lg">
+          <select class="form-select">
+            <option>Any Max Price</option>
+            <option>£5,000</option><option>£10,000</option><option>£20,000</option><option>£50,000</option>
+          </select>
+        </div>
+        <div class="col-12 col-lg-auto">
+          <button class="btn-search w-100">Search (43)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FEATURED CARS -->
+<section class="featured-section">
+  <div class="container">
+    <div class="featured-row">
+      <div class="col-main">
+        <div class="car-card-main">
+          <img src="https://images.67degreescdn.co.uk/pe0UjQhx-kMZdpMyeMxExtv-BYg=/1110x832/smart/247/3/635113/39c65028fe376422c4fe7bd57230fe055a75696b_-eco_cars_motor_company-i-200dad60-5eaa-11f1-91c1-868076d13b73.jpeg" alt="Toyota Alphard"/>
+          <div class="car-info">
+            <div class="car-name">Toyota Alphard</div>
+            <div class="car-sub">2.4 HYBRID</div>
+          </div>
+          <div class="heart"><i class="far fa-heart"></i></div>
+        </div>
+      </div>
+      <div class="col-mid">
+        <div class="car-card-sm">
+          <img src="https://images.67degreescdn.co.uk/V5a6Qr-SziuqklLBloQ7BYWzwqI=/1110x846/smart/247/3/635121/06244a2686de633a0b587a79ffe36906489985bb_-eco_cars_motor_company-i-34609b2a-5eae-11f1-8e2a-868076d13b73.jpeg" alt="Toyota Vellfire"/>
+          <div class="car-info">
+            <div class="car-name">Toyota Vellfire</div>
+            <div class="car-sub">V6</div>
+          </div>
+          <div class="heart"><i class="far fa-heart"></i></div>
+        </div>
+        <div class="car-card-sm">
+          <img src="https://images.67degreescdn.co.uk/L_2xDp2BLn2Nq-HUs845tSYJiQg=/1110x832/smart/247/3/635119/c7496d71934bf99b248eb8df4fb8ec95ea549d03_-eco_cars_motor_company-i-f01f4354-5eac-11f1-8316-868076d13b73.jpeg" alt="Toyota"/>
+          <div class="car-info">
+            <div class="car-name">Toyota</div>
+          </div>
+          <div class="heart"><i class="far fa-heart"></i></div>
+        </div>
+      </div>
+      <div class="col-side">
+        <div class="view-all-card">
+          <div class="arrow-icon">
+            <i class="fas fa-chevron-right"></i><i class="fas fa-chevron-right" style="margin-left:-12px;opacity:.5"></i>
+          </div>
+          <p>View our vehicles for sale</p>
+          <a href="#" class="btn-view">View</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- PART EXCHANGE -->
+<section class="part-exchange">
+  <div class="container">
+    <div class="content">
+      <h2>Part Exchange</h2>
+      <p>See what we can offer you. Get in touch today.</p>
+      <div class="reg-form">
+        <div class="reg-flag"><span class="stars">UK</span></div>
+        <input type="text" class="reg-input" placeholder="ENTER REG" maxlength="8"/>
+        <button class="btn-valuation">Start Valuation</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about-section">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <h2>Welcome to Eco Cars Motor Company</h2>
+        <p>Welcome to Eco Cars Motor Company Ltd, a trusted independent car dealership specialising in carefully selected used vehicles, Japanese imports and specialist vehicles for customers across London, Essex, Yorkshire and the wider UK & Scotland.
+        </p>
+        <div class="about-extra">
+          <p style="margin-top:12px">
+          With over 15 years of experience in the motor trade, our journey started from humble beginnings, trading from a small driveway with just three vehicles. Today, we have grown into a well-established dealership stocking a wide range of vehicles including Japanese imports, luxury MPVs, left-hand drive vehicles and prestige used cars.          </p>
+          <p style="margin-top:12px">
+          Our mission has always remained the same to provide high-quality vehicles with honest service and complete transparency.
+          </p>
+        </div>
+        <a href="#" class="read-more">Read more </a>
+      </div>
+      <div class="col-lg-6">
+        <img src="https://images.67degreescdn.co.uk/CVWdho1OdQUvVFvhiKthweDVqD8=/459x258/smart/247/6/734d81330cc7c82e859c_home-secondary.jpg" srcset="https://images.67degreescdn.co.uk/CVWdho1OdQUvVFvhiKthweDVqD8=/459x258/smart/247/6/734d81330cc7c82e859c_home-secondary.jpg 1x, https://images.67degreescdn.co.uk/UCNXJ8yz85mLELkmIZ6f4s0jp_k=/918x516/smart/247/6/734d81330cc7c82e859c_home-secondary.jpg 2x" alt="Welcome to Eco Cars Motor Company">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUICK LINKS -->
+<div class="quick-links">
+  <div class="container-fluid px-0">
+    <div class="row g-0">
+      <div class="col-6 col-md linkbox"><a href="#" class="qlink">Used Cars <i class="fas fa-chevron-right"></i></a></div>
+      <div class="col-6 col-md linkbox"><a href="#" class="qlink">Warranty <i class="fas fa-chevron-right"></i></a></div>
+      <div class="col-6 col-md linkbox"><a href="#" class="qlink">Sell Your Car <i class="fas fa-chevron-right"></i></a></div>
+      <div class="col-6 col-md linkbox"><a href="#" class="qlink">About Us <i class="fas fa-chevron-right"></i></a></div>
+      <div class="col-6 col-md linkbox"><a href="#" class="qlink">Contact Us </i></a></div>
+    </div>
+  </div>
+</div>
+
+<!-- USED VEHICLES -->
+<!-- USED VEHICLES -->
+<section class="used-vehicles">
+  <div class="container">
+    <div class="sec-head">
+      <div class="sec-head-left">
+        <span class="badge-new">New arrivals</span>
+        <a href="#" class="btn-view-all">View all</a>
+      </div>
+      <h2>Used vehicles in Romford</h2>
+    </div>
+
+    <div class="vehicle-slider-outer">
+      <div class="vehicle-track">
+
+        <!-- Card 1 -->
+        <div class="vehicle-card-wrap">
+          <div class="vehicle-card">
+            <div class="img-wrap">
+              <img src="https://images.67degreescdn.co.uk/fNWyewF2U3VoDYv3mZx2Y2reY68=/fit-in/700x526/filters:fill(0d0d0d)/247/3/635729/643193e0e74bdcbb3b381e2dad12ee3e25f62a13_-eco_cars_motor_company-i-e28dfc4a-5ff0-11f1-a275-868076d13b73.jpeg" alt="Toyota Alphard"/>
+              <span class="badge-tag badge-red">HYBRID LOW MILEAGE</span>
+              <div class="fav-btn"><i class="far fa-heart"></i></div>
+              <div class="photos-count"><i class="fas fa-camera me-1"></i>31</div>
+            </div>
+            <div class="card-body">
+              <div class="car-title">Toyota Alphard</div>
+              <div class="car-variant">2.4 HYBRID</div>
+              <div class="car-specs">
+                <span class="spec-pill">Year: 2012 (12)</span>
+                <span class="spec-pill">Mileage: 35,200 miles</span>
+                <span class="spec-pill">Fuel Type: Hybrid</span>
+                <span class="spec-pill">Transmission: Automatic</span>
+              </div>
+              <div class="price-row">
+                <div class="price">£14,995</div>
+              </div>
+              <div class="location-tag"><i class="fas fa-map-marker-alt"></i> Eco Cars Motor Company (London)</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="vehicle-card-wrap">
+          <div class="vehicle-card">
+            <div class="img-wrap">
+              <img src="https://images.67degreescdn.co.uk/JZLV5XOOi1tZ8oK7FBrXONLPo90=/fit-in/700x526/filters:fill(0d0d0d)/247/3/635121/06244a2686de633a0b587a79ffe36906489985bb_-eco_cars_motor_company-i-34609b2a-5eae-11f1-8e2a-868076d13b73.jpeg" alt="Toyota Vellfire"/>
+              <span class="badge-tag badge-red">ULEZ ✅ HYBRID ✅ 7 SEATS ✅ LEATHERS ✅</span>
+              <div class="fav-btn"><i class="far fa-heart"></i></div>
+              <div class="photos-count"><i class="fas fa-camera me-1"></i>28</div>
+            </div>
+            <div class="card-body">
+              <div class="car-title">Toyota Vellfire</div>
+              <div class="car-variant">V6</div>
+              <div class="car-specs">
+                <span class="spec-pill">Year: 2014 (63)</span>
+                <span class="spec-pill">Mileage: 43,800 miles</span>
+                <span class="spec-pill">Fuel Type: Petrol</span>
+                <span class="spec-pill">Transmission: Automatic</span>
+              </div>
+              <div class="price-row">
+                <div class="price">£14,995</div>
+              </div>
+              <div class="location-tag"><i class="fas fa-map-marker-alt"></i> Eco Cars Motor Company (London)</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="vehicle-card-wrap">
+          <div class="vehicle-card">
+            <div class="img-wrap">
+              <img src="https://images.67degreescdn.co.uk/L_2xDp2BLn2Nq-HUs845tSYJiQg=/1110x832/smart/247/3/635119/c7496d71934bf99b248eb8df4fb8ec95ea549d03_-eco_cars_motor_company-i-f01f4354-5eac-11f1-8316-868076d13b73.jpeg" alt="Toyota"/>
+              <span class="badge-tag badge-red">ULEZ ✅ HYBRID ✅ 7 SEATS ✅</span>
+              <div class="fav-btn"><i class="far fa-heart"></i></div>
+              <div class="photos-count"><i class="fas fa-camera me-1"></i>26</div>
+            </div>
+            <div class="card-body">
+              <div class="car-title">Toyota</div>
+              <div class="car-variant">Executive Lounge</div>
+              <div class="car-specs">
+                <span class="spec-pill">Year: 2019 (19)</span>
+                <span class="spec-pill">Mileage: 63,700 miles</span>
+                <span class="spec-pill">Fuel Type: Hybrid</span>
+                <span class="spec-pill">Transmission: Automatic</span>
+              </div>
+              <div class="price-row">
+                <div class="price">£15,995</div>
+              </div>
+              <div class="location-tag"><i class="fas fa-map-marker-alt"></i> Eco Cars Motor Company (London)</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="vehicle-card-wrap">
+          <div class="vehicle-card">
+            <div class="img-wrap">
+              <img src="https://images.67degreescdn.co.uk/xslThAzHAm_A4NqMscRMUyyesYM=/fit-in/700x526/filters:fill(0d0d0d)/247/3/635113/39c65028fe376422c4fe7bd57230fe055a75696b_-eco_cars_motor_company-i-200dad60-5eaa-11f1-91c1-868076d13b73.jpeg" alt="Toyota Alphard"/>
+              <span class="badge-tag badge-red">Japanese Import • Low Miles</span>
+              <div class="fav-btn"><i class="far fa-heart"></i></div>
+              <div class="photos-count"><i class="fas fa-camera me-1"></i>52</div>
+            </div>
+            <div class="card-body">
+              <div class="car-title">Toyota </div>
+              <div class="car-variant">2.5 Hybrid Executive Lounge 5dr</div>
+              <div class="car-specs">
+                <span class="spec-pill">Year: 2019 (69)</span>
+                <span class="spec-pill">Mileage: 32,100 miles</span>
+                <span class="spec-pill">Fuel Type: Hybrid</span>
+                <span class="spec-pill">Transmission: Auto</span>
+              </div>
+              <div class="price-row">
+                <div class="price">£11,995</div>
+              </div>
+              <div class="location-tag"><i class="fas fa-map-marker-alt"></i> Eco Cars Motor Company (London)</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="vehicle-card-wrap">
+          <div class="vehicle-card">
+            <div class="img-wrap">
+              <img src="https://images.67degreescdn.co.uk/g7z15J74GiDk6yjwlintVGWQQYM=/fit-in/700x526/filters:fill(0d0d0d)/247/3/635095/e100a300fae08a7c95388aa00cc151a9d40d747f_-eco_cars_motor_company-i-cff05d4a-5ea5-11f1-80b2-868076d13b73.jpeg"/>
+              <span class="badge-tag badge-red">Full Service History</span>
+              <div class="fav-btn"><i class="far fa-heart"></i></div>
+              <div class="photos-count"><i class="fas fa-camera me-1"></i>38</div>
+            </div>
+            <div class="card-body">
+              <div class="car-title">Toyota Vellfire</div>
+              <div class="car-variant">2.0 520d M Sport Touring 5dr</div>
+              <div class="car-specs">
+                <span class="spec-pill">Year: 2018 (18)</span>
+                <span class="spec-pill">Mileage: 67,500 miles</span>
+                <span class="spec-pill">Fuel Type: Diesel</span>
+                <span class="spec-pill">Transmission: Auto</span>
+              </div>
+              <div class="price-row">
+                <div class="price">£19,490</div>
+              </div>
+              <div class="location-tag"><i class="fas fa-map-marker-alt"></i> Eco Cars Motor Company (London)</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="vehicle-card-wrap">
+          <div class="vehicle-card">
+            <div class="img-wrap">
+              <img src="https://images.67degreescdn.co.uk/L2FT2y84_0Sf_0j6TK-yTOCsar8=/fit-in/700x526/filters:fill(0d0d0d)/247/3/633848/38932dc062e2246108dd3b37368faae4ed686be8_-eco_cars_motor_company-i-28d97c2a-5c4e-11f1-b426-868076d13b73.jpeg"/>
+              <span class="badge-tag badge-red">Cameras • Pan Roof • Massage Seats</span>
+              <div class="fav-btn"><i class="far fa-heart"></i></div>
+              <div class="photos-count"><i class="fas fa-camera me-1"></i>46</div>
+            </div>
+            <div class="card-body">
+              <div class="car-title">Volo V60</div>
+              <div class="car-variant">1.6 C4 Picasso Exclusive+ Blue HDi 5dr</div>
+              <div class="car-specs">
+                <span class="spec-pill">Year: 2015 (65)</span>
+                <span class="spec-pill">Mileage: 84,309 miles</span>
+                <span class="spec-pill">Fuel Type: Diesel</span>
+                <span class="spec-pill">Transmission: Manual</span>
+              </div>
+              <div class="price-row">
+                <div class="price">£4,495</div>
+              </div>
+              <div class="location-tag"><i class="fas fa-map-marker-alt"></i> Eco Cars Motor Company (London)</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Dots -->
+    <div class="vehicle-dots">
+      <span class="vehicle-dot active"></span>
+      <span class="vehicle-dot"></span>
+      <span class="vehicle-dot"></span>
+      <span class="vehicle-dot"></span>
+    </div>
+
+    <a href="#" class="btn-view-all-lg">View all</a>
+  </div>
+</section>
+<!-- JAPANESE IMPORTS -->
+<section class="japanese-section">
+  <div class="container">
+    <div class="content">
+      <h2>Specialists in Japanese Imports &amp; Unique Vehicles</h2>
+      <p>At Eco Cars Motor Company, we source vehicles you won't always find on the typical forecourt. From luxury Japanese MPVs to left-hand drive and specialist vehicles, discover the experience and expertise behind our carefully selected stock.</p>
+      <a href="#" class="btn-view-white">View</a>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews-section">
+  <div class="container">
+    <div class="row justify-content-center g-4">
+      <div class="col-md-5">
+        <div class="review-platform p-4">
+          <div class="platform-name autotrader-color">
+            <img src="https://images.67degreescdn.co.uk/ONvY_2YsXGaR21W0ZEHEHkJGZVs=/fit-in/200x40/filters:no_upscale()/247/6/b15b57e033842aef6269_autotrader-darkmode2.png" alt="Autotrader Reviews">
+          </div>
+          <div class="stars mt-2">★★★★★ <a href="#">Read our reviews</a></div>
+        </div>
+      </div>
+      <div class="col-md-5">
+        <div class="review-platform p-4">
+          <div class="platform-name d-flex align-items-center justify-content-center gap-1 fw-bold" style="font-size:22px">
+            <span class="google-blue">G</span><span class="google-red">o</span><span class="google-yellow">o</span><span class="google-blue">g</span><span class="google-green">l</span><span class="google-red">e</span>
+          </div>
+          <div class="stars mt-2">★★★★★ <a href="#">Read our reviews</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-6 col-md-3">
+        <h6>Explore</h6>
+        <ul>
+          <li><a href="#">Home</a></li><li><a href="#">New Cars</a></li><li><a href="#">Used Cars</a></li>
+          <li><a href="#">Sold Cars</a></li><li><a href="#">Contact</a></li>
+          <li><a href="#">Complaints Policy</a></li><li><a href="#">Compliance Document</a></li>
+          <li><a href="#">Sitemap</a></li><li><a href="#">Disclaimer</a></li>
+          <li><a href="#">Privacy Policy</a></li><li><a href="#">Cookie Preferences</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-3">
+        <h6>Manufacturers</h6>
+        <ul>
+          <li><a href="#">Toyota</a></li><li><a href="#">Audi</a></li><li><a href="#">Ford</a></li>
+          <li><a href="#">Mercedes-Benz</a></li><li><a href="#">Citroën</a></li><li><a href="#">Nissan</a></li>
+          <li><a href="#">Honda</a></li><li><a href="#">Seat</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3">
+        <h6>Get In Touch</h6>
+        <div class="footer-contact">
+          <div><i class="fas fa-map-marker-alt"></i><strong style="color:#fff">View Locations</strong></div>
+          <div class="mt-2"><i class="fas fa-building"></i><span>Eco Cars Motor Company (London)</span></div>
+          <div><a href="tel:01144372786"><i class="fas fa-phone-alt"></i>0114 437 2786</a></div>
+          <div class="mt-2"><i class="fas fa-building"></i><span>Eco Cars Motor Company (Yorkshire)</span></div>
+          <div><a href="tel:01144372786"><i class="fas fa-phone-alt"></i>0114 437 2786</a></div>
+          <a href="#" class="whatsapp-btn"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <h6>Connect with us</h6>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="mt-5 pt-4" style="border-top:1px solid #2a2a2a;font-size:11px;color:#bdbaba;line-height:1.8">
+      <p>Eco Cars Motor Company Ltd (FRN 1055225) is an Introducer Appointed Representative of Jigsaw Finance Limited, which is authorised and regulated by the Financial Conduct Authority. FRN 679612. Jigsaw<br>Finance Limited is a credit broker and not a lender. </p>
+      <br><p class="mt-2"><strong style="color:#ada9a9">Address:</strong>174 Fitzwilliam Road, Rotherham, South Yorkshire, S65 1QA<br><br>
+ <strong style="color:#afabab">Company registration number:</strong> 11123456789 | Company registered in England and Wales.</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <div class="d-flex flex-column flex-md-row align-items-center justify-content-between gap-2">
+        <div>Website by<br> <a href="#"><strong>sixtyseven°</strong></a></div>
+        <div>© 2026 All Rights Reserved</div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp Float Button -->
+<a href="https://wa.me/441144372786" class="wa-float" target="_blank">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
